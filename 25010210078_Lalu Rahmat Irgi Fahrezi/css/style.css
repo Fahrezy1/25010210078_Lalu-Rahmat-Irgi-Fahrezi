@@ -1,0 +1,513 @@
+body {
+  scroll-behavior: smooth;
+}
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(to right, #2f7793, #bbbdc2);
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.hero img {
+  max-width: 300px;
+}
+
+/* ------------------------------------- Menu About -------------------------------------------*/
+.about-section {
+  background-color: #f8fafc;
+}
+
+.about-img {
+  width: 300px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.about-subtitle {
+  color: #183e78;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 10px 0 15px;
+  color: #0f172a;
+}
+
+.about-desc {
+  color: #475569;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.about-bio p {
+  margin-bottom: 10px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.about-bio i {
+  color: #183e78;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 26px;
+  }
+
+  .about-img {
+    margin-bottom: 20px;
+  }
+}
+
+/*--------------------------------- Menu About -------------------------------------------------*/
+
+/*--------------------------------- Crousel Gallery ----------------------------------------------*/
+.portfolio-section {
+  background-color: #f8fafc;
+}
+
+.portfolio-card {
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  transition: 0.3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-8px);
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.portfolio-content {
+  padding: 18px;
+  text-align: center;
+}
+
+.portfolio-content h5 {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.portfolio-content p {
+  font-size: 14px;
+  color: #475569;
+  margin: 0;
+}
+
+/* CONTROL ICON */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .portfolio-card img {
+    height: 180px;
+  }
+}
+
+/*--------------------------------- Crousel Gallery ----------------------------------------------*/
+
+
+
+
+
+
+
+/* ------------------------------------ About --------------------------------------------------*/
+
+/* SECTION */
+.about-section {
+  padding: 100px 0;
+  background-color: #ffffff;
+}
+
+/* LABEL */
+.about-label {
+  
+  color: #183e78;
+  font-weight: 600;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+/* TITLE */
+.about-title {
+  font-size: 42px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 20px 0;
+  line-height: 1.2;
+}
+
+/* DESCRIPTION */
+.about-desc {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 520px;
+}
+
+/* RIGHT SIDE */
+.friend-title {
+  font-weight: 700;
+  color: #183e78;
+  margin-bottom: 15px;
+}
+.tombol{
+  background-color: #183e78;
+}
+
+.friend-desc {
+  color: #64748b;
+  font-size: 16px;
+  max-width: 420px;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.social-icons a {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #cbd5e1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-size: 18px;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: #0e78ce;
+  color: #ffffff;
+  border-color: #14b8a6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .about-title {
+    font-size: 32px;
+  }
+
+  .about-section {
+    padding: 70px 20px;
+  }
+}
+ 
+/* ------------------------------------ About --------------------------------------------------*/
+
+
+/* ------------------------------------ Skills--------------------------------------------------*/
+
+.skill-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+.nama {
+  margin-left: 170px;
+}
+.progress {
+  height: 22px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.progress-bar {
+  font-weight: bold;
+  transition: width 2s ease;
+  width: 95%;
+}
+.progress-bar1 {
+  font-weight: bold;
+  transition: width 2s ease;
+  width: 80%;
+}
+.progress-bar2 {
+  font-weight: bold;
+  transition: width 2s ease;
+  width: 70%;
+}
+.progress-bar3 {
+  font-weight: bold;
+  transition: width 2s ease;
+  width: 90%;
+}
+.container1 {
+  padding: 300px;
+}
+
+/* ------------------------------------ Skills --------------------------------------------------*/
+
+
+
+/* ------------------------------------ Hobi --------------------------------------------------*/
+
+.hobby-card {
+  padding: 20px 10px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.hobby-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.hobby-icon {
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 32px;
+}
+
+h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .hobby-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 26px;
+  }
+}
+/* ------------------------------------ Hobi --------------------------------------------------*/
+
+
+/* ------------------------------------ Form Contact -------------------------------------------*/
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #0d6efd;
+}
+
+/* SECTION */
+.contact-section {
+  padding: 80px 0;
+}
+
+/* HEADER */
+.contact-label {
+  color:#174893;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.contact-title {
+  font-size: 42px;
+  font-weight: 700;
+  margin: 10px 0;
+  color: #0f172a;
+}
+
+.contact-subtitle {
+  color: #64748b;
+  max-width: 520px;
+  margin: auto;
+}
+
+/* FORM */
+.contact-form {
+  max-width: 900px;
+  margin: auto;
+}
+
+.form-label {
+  color:#183e78;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-custom {
+  background: #000000;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+}
+
+.form-custom:focus {
+  box-shadow: none;
+  outline: 2px solid#0d6efd;
+  background: #e9eef4;
+}
+
+/* BUTTON */
+.btn-submit {
+  background:#183e78;
+  color: #fff;
+  border-radius: 30px;
+  padding: 14px;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  background: #0f766e;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-title {
+    font-size: 32px;
+  }
+
+  .contact-form {
+    padding: 0 10px;
+  }
+}
+
+/* ------------------------------------ Form Contact -------------------------------------------*/
+
+
+/* ------------------------------------ Footer -------------------------------------------------*/
+
+.footer-section {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #cbd5f5;
+  padding: 70px 0 30px;
+
+}
+
+.footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #fafafa;
+  margin-left: 30px;
+}
+
+.footer-desc {
+  margin-top: 15px;
+  line-height: 1.7;
+  color: #94a3b8;
+}
+
+.footer-title {
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  
+}
+
+.footer-alamat{
+  list-style: none;
+}
+.footer-menu {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-menu li {
+  margin-bottom: 10px;
+}
+
+.footer-menu a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-menu a:hover {
+  color: #14b8a6;
+  padding-left: 5px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.footer-social a:hover {
+  background: #14b8a6;
+  color: #020617;
+}
+
+.footer-line {
+  margin: 40px 0 20px;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer-section {
+    text-align: center;
+  }
+
+  .footer-social a {
+    margin: 5px;
+  }
+}
+/* ------------------------------------ Footer -------------------------------------------------*/
+
+
+/* ------------------------------------ Whatapps -------------------------------------------------*/
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    line-height: 55px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    background-color: #1ebe5d;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* ------------------------------------ Whatapps -------------------------------------------------*/
+
